@@ -18,6 +18,7 @@ def index():
     return render_template("index.html")
 
 @app.route('/', methods=['POST'])
+
 def summarize():
     input_type = request.form.get("input_type")
     target_language = request.form.get("language")
